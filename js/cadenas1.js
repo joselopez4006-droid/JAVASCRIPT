@@ -44,6 +44,8 @@ console.log("===========================");
 
 //console.log("Nombre de usuario: " + nombusu);
 
+//BUSCAR PALABRAS DENTRO DE UNA FRASE Y PONERLO EN MINUSCULA
+
 console.log("=======Ejemplo de resultado=======");
 let fras = prompt("Ingrese una frase");
 let palab = prompt("Ingresa una palabra");
@@ -70,6 +72,8 @@ let segunda = frase.lastIndexOf(palabra);
 console.log("La última posición de la palabra empieza en: " + segunda);
 console.log("===========================");
 
+//EXTRAER PALABRAS DESDE UN LUGAR @
+
 console.log("=======Ejemplo de resultado=======");
 let correo = prompt("Ingrese un correo electrónico");
 let arroba = correo.indexOf("@");
@@ -81,8 +85,6 @@ console.log("Dominio: " + correo.slice(arroba+1));
 console.log("Tipo de correo: " + correo.slice(arroba+1,punto)); 
 
 //console.log("Arroba en: " + arroba);
-
-
 
 /*===========================
 Nombre: José Gregorio López Gutiérrez
@@ -104,7 +106,8 @@ ES una imagen JPG: true
 ES una imagen PNG: false
 ES una imagen SVG: false
 ES una imagen WEB: false
-*/
+
+//EXTRAER PALABRAS
 
 let arch = prompt("Ingrese el nombre de un archivo");
 let punto = arch.lastIndexOf(".");
@@ -118,7 +121,44 @@ console.log("ES una imagen PNG: " + arch.includes("png"));
 console.log("ES una imagen SVG: " + arch.includes("svg"));
 console.log("ES una imagen WEB: " + arch.includes("web"));
 
+console.log("===========================");
+
+//SUSTITUIR PALABRAS
+
+console.log("==========Ejemplo de resultado============");
+let fras = prompt("Ingrese una frase");
+let palab = prompt("Ingrese palabra a sustituir");
+let sust = prompt("Ingrese nueva palabra");
+let resul = fras.replaceAll(palab, sust);
+console.log("Frase original: "+fras);
+console.log("Palabra a sustituir: "+palab);
+console.log("Nueva palabra: "+sust);
+console.log("Resultado: " + resul);             + " " + mayap1 + minap1 + " " + mayap2 + mi
+console.log("===========================");*/
+
+//FORMATEAR NOMBRES
+
+console.log("==========Ejemplo de resultado============");
+let nom = prompt("Ingrese su nombre");
+let apell1 = prompt("Ingrese su primer apellido");
+let apell2 = prompt("Ingrese su segundo apellido");
+
+let maynom = nom.trim().slice(0, 1).toUpperCase();
+let minnom = nom.trim().slice(1).toLowerCase();
+let nomcompleto = maynom + minnom;
+
+let mayap1 = apell1.trim().slice(0, 1).toUpperCase();
+let minap1 = apell1.trim().slice(1).toLowerCase();
+let ap1completo = mayap1 + minap1;
+
+let mayap2 = apell2.trim().slice(0, 1).toUpperCase();
+let minap2 = apell2.trim().slice(1).toLowerCase();
+let ap2completo = mayap2 + minap2;
 
 
+console.log("Nombre introducido: "+nom);
+console.log("Nombre introducido: " + apell1);
+console.log("Nombre introducido: " + apell2);
+console.log("Resultado: " + nomcompleto + " " + ap1completo + " " + ap2completo);
 
 
