@@ -134,7 +134,7 @@ console.log("Frase original: "+fras);
 console.log("Palabra a sustituir: "+palab);
 console.log("Nueva palabra: "+sust);
 console.log("Resultado: " + resul);             + " " + mayap1 + minap1 + " " + mayap2 + mi
-console.log("===========================");*/
+console.log("===========================");
 
 //FORMATEAR NOMBRES
 
@@ -159,6 +159,6 @@ let ap2completo = mayap2 + minap2;
 console.log("Nombre introducido: "+nom);
 console.log("Nombre introducido: " + apell1);
 console.log("Nombre introducido: " + apell2);
-console.log("Resultado: " + nomcompleto + " " + ap1completo + " " + ap2completo);
+console.log("Resultado: " + nomcompleto + " " + ap1completo + " " + ap2completo);*/
 
 
