@@ -29,7 +29,7 @@ console.log(Math.min(10, 25, 8, 17));
 console.log(Math.round(10.267));
 
 //reondeo hacia abajo
-console.log(Math.floor(10.25));
+console.log(Math.floor(10.25));    
 console.log(Math.floor(-10.65));
 
 //elimina decimal
@@ -63,10 +63,10 @@ console.log(numero.toFixed(3));  // 12.568
 let num = Number(prompt("Ingrese un número decimal"));
 console.log("Ejemplo de resultado: ");
 console.log("Número original: " + num);
-console.log("Math.round(): " + Math.round(num));
-console.log("Math.floor(): " + Math.floor(num));
-console.log("Math.ceil(): " + Math.ceil(num)); // redondea hacia arriba
-console.log("Math.trunc(): " + Math.trunc(num));
+console.log("Math.round(): " + Math.round(num));  //Math.ceil() redondeo normal
+console.log("Math.floor(): " + Math.floor(num));  //Math.floor() redondeo hacia abajo
+console.log("Math.ceil(): " + Math.ceil(num));    //redondea hacia arriba
+console.log("Math.trunc(): " + Math.trunc(num));  //Math.trunc()redondeo,omite decimales
 
 let num = Number(prompt("Ingrese un entero positivo"));
 console.log("Ejemplo de resultado: ");
@@ -97,7 +97,7 @@ let dif = temp1 - temp2;
 console.log("Ejemplo de resultado");
 console.log("Temperatura en Córdoba: " + temp1 + " ºC");
 console.log("Temperatura en Granada: " + temp2 + " ºC");
-console.log("Diferencia de temperatura: " + Math.abs(dif) + " ºC");*/
+console.log("Diferencia de temperatura: " + Math.abs(dif) + " ºC");
 
 let num1 = Math.floor(Math.random() * 6) + 1;
 let num2 = Math.floor(Math.random() * 6) + 1;
@@ -110,3 +110,51 @@ console.log("Tercer dado: "+num3);
 console.log("Total: "+ tot);
 console.log("Valor máximo: "+ Math.max(num1,num2,num3));
 console.log("Valor mínimo: "+ Math.max(num1,num2,num3));
+
+let minimo = Number(prompt("Ingrese número minimo"));
+let maximo = Number(prompt("Ingrese número máximo"));
+console.log("=======Ejemplo de resultado=======");
+
+console.log("Número mínimo: " + minimo);
+console.log("Número máximo: " + maximo);
+
+let numero1 = Math.floor(Math.random() * (maximo - minimo + 1)) + minimo;
+let numero2 = Math.floor(Math.random() * (maximo - minimo + 1)) + minimo;
+let numero3 = Math.floor(Math.random() * (maximo - minimo + 1)) + minimo;
+
+console.log("El primer número es: " + numero1);
+console.log("El segundo número es: " + numero2);
+console.log("El tercer número es: " + numero3);
+
+console.log("===========================");
+
+
+console.log("=======Ejemplo de resultado=======");
+
+let bus = 50;
+let cant = Number(prompt("Ingrese número de pasajeros"));
+let personas = cant+bus;
+let autobuses = Math.ceil (personas/bus);
+let plazdis = bus*autobuses;
+let plazlib = plazdis-personas;
+console.log("Personas: " + personas);
+console.log("Autobuses necesarios: " + Math.ceil(autobuses));
+console.log("Plazas disponibles: " + plazdis);
+console.log("Plazas libres: " + plazlib);
+console.log("===========================")
+
+
+//console.log("Math.ceil(): " + Math.ceil(num)); // redondea hacia arriba
+
+let cantidadsegundos = Number(prompt("Ingrese número de segundos"));
+let minutos = Math.floor(cantidadsegundos/60);
+let segundosrestantes = cantidadsegundos%60;
+let horas = Math.floor(minutos/60);
+let minutosrestantes = minutos%60;
+
+console.log("Son; " + Math.floor(horas) +" horas");
+console.log("Son; " + Math.floor(minutos) +" minutos");
+console.log("Son; " + Math.floor(segundosrestantes) +" segundos");*/
+
+
+

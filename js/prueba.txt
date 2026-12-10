@@ -1,0 +1,33 @@
+/*===========================
+Nombre: José Gregorio López Gutiérrez
+Fecha: 10/12/26
+Módulo: MF0951- Integración de componentes software en páginas web
+Unidad: UF1305- Programación con leguajes de guión en páginas web
+-------------------------------------------------------------------
+Analizamos un archivo:
+Solicita el nombre de un archivo, incluida su extensión.
+Obtén por separado el nombre y la extensión.
+Utiliza lastIndexOf() para localizar el último punto, ya
+que el nombre del archivo podría contener varios.
+-------------------------------------------------
+=======Ejemplo de resultado=======
+Archivo: vacaciones.2026.jpg
+Nombre: vacaciones.2026
+Extensión: jpg
+ES una imagen JPG: true
+ES una imagen PNG: false
+ES una imagen SVG: false
+ES una imagen WEB: false
+*/
+
+let arch = prompt("Ingrese el nombre de un archivo");
+let punto = arch.lastIndexOf(".");
+console.log("Nombre del archivo: "+arch);
+console.log("Nombre: "+ arch.slice(0,punto));
+let exten = arch.slice(punto+1);
+console.log("Extensión: " + exten)
+
+console.log("ES una imagen JPG: " + arch.includes("jpg"));
+console.log("ES una imagen PNG: " + arch.includes("png"));
+console.log("ES una imagen SVG: " + arch.includes("svg"));
+console.log("ES una imagen WEB: " + arch.includes("web"));
