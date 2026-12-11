@@ -1,0 +1,41 @@
+/*==================================================================
+Nombre: José Gregorio López Gutiérrez
+Fecha: 04/12/26
+Módulo: MF0951- Integración de componentes software en páginas web
+Unidad: UF1305- Programación con leguajes de guión en páginas web
+-------------------------------------------------------------------
+Solicita el nombre de una persona y el número de pasos que ha realizado durante cinco días.
+calcula el total de pasos, la media diaria, el mayor y el menor número de pasos realizados
+en un día y la diferencia entre ambos. Suponiendo que cada paso equivale a 0.75 metros,
+ calcula la distancia recorrida en kilómetros */
+console.log("======Ejemplo de resultado======");
+let nombre = prompt("Ingrese su nombre ").trim();
+let dia1 = Number(prompt("Número de pasos del día 1"));
+let dia2 = Number(prompt("Número de pasos del día 2"));
+let dia3 = Number(prompt("Número de pasos del día 3"));
+let dia4 = Number(prompt("Número de pasos del día 4"));
+let dia5 = Number(prompt("Número de pasos del día 5"));
+const PASOS = 0.75;
+let totalPasos = dia1+dia2+dia3+dia4+dia5;
+let pasosKilom = (totalPasos*0.75)/1000;
+let media = totalPasos/5;
+let mayor = Math.max(dia1,dia2,dia3,dia4,dia5);
+let menor = Math.min(dia1,dia2,dia3,dia4,dia5);
+console.log(`
+    ======== ACTIVIDAD FÍSICA =========
+    Participante: ${nombre}
+    
+    Lunes: ${dia1}
+    Martes: ${dia2}
+    Miercoles: ${dia3}
+    Jueves: ${dia4}
+    Viernes: ${dia5}
+    ------------------------------------
+    Total de pasos: ${totalPasos}
+    Media diaria: ${media}
+    Máximo diario: ${mayor}
+    Mínimo diario: ${menor}
+    Diferencia: ${mayor-menor}
+    Distancia recorrida: ${pasosKilom.toFixed(2)+" Km"}
+    =========================================
+    `)

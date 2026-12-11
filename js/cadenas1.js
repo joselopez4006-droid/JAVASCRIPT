@@ -159,6 +159,123 @@ let ap2completo = mayap2 + minap2;
 console.log("Nombre introducido: "+nom);
 console.log("Nombre introducido: " + apell1);
 console.log("Nombre introducido: " + apell2);
-console.log("Resultado: " + nomcompleto + " " + ap1completo + " " + ap2completo);*/
+console.log("Resultado: " + nomcompleto + " " + ap1completo + " " + ap2completo);
 
 
+console.log("==========Ejemplo de resultado============");
+let num = prompt("Ingrese número de tarjeta de cuenta");
+/*let extraer = num.slice(0,11);
+let sust = "************";
+let sobra = num.slice(12);
+let cambio = extraer.replaceAll(extraer,sust);*/
+/*
+let numsecret = "*".repeat(12)+num.slice(-4);
+
+console.log("Número de ficticio: "+num);
+console.log("Tarjeta: "+numsecret);
+console.log("===========================");
+
+console.log("======Ejemplo de resultado======");
+let nom = prompt("Ingrese nombre").trim();
+let apell1 = prompt("Ingrese primer apellido").trim();
+let apell2 = prompt("Ingrese segundo apellido").trim();
+let evento = prompt("Ingrese nombre de evento").toUpperCase();
+let preci = Number(prompt("Ingrese el precio de la entrada"));
+let entrad = Number(prompt("Cuantas entradas vas a comprar"));
+let localiz = nom.charAt(0)+apell1.charAt(0)+apell2.charAt(0);
+let inic = localiz.toUpperCase();
+let n1 = Math.floor(Math.random())*10;
+let n2 = Math.floor(Math.random())*10;
+let n3 = Math.floor(Math.random())*10;
+let n4 = Math.floor(Math.random())*10;
+
+console.log("Evento: "+evento);
+console.log("Asistente: "+nom+" "+ apell1+" " +apell2);
+console.log("Localizador: "+inic+"-"+n1+n2+n3+n4);
+
+let nombre = prompt("Nombre de destinatario");
+let tipoFlor = prompt("¿Que tipo de flor es?");
+let precioFlor = Number(prompt("¿Precio de cada flor?"));
+let numeroFlores = Number(prompt("¿Cuantas flores quieres?"));
+const ENVOLTORIO = 2.5;
+let precioFinal = (numeroFlores*precioFlor+ENVOLTORIO);
+
+console.log(`
+    ==========================
+        PEDIDO FLORES
+    ==========================
+    Para: ${nombre.toUpperCase()}
+    Tipo de flor: ${tipoFlor.charAt(0).toUpperCase() + tipoFlor.slice(1).toLowerCase()}
+    Número de flores: ${numeroFlores}
+    Precio por flor: ${precioFlor}€
+    Envoltorio: ${ENVOLTORIO}€
+    ----------------------------
+    Total del pedido: ${precioFinal.toFixed(2)}€ // .toFixed(2) con dos decimales
+    `)
+    
+// El principito    Antoine de Saint-Exupéry
+
+console.log("======Ejemplo de resultado======");
+let nombre = prompt("Nombre de usuario").trim();
+let titulo = prompt("Titulo del libro").trim();
+let autor = prompt("¿Quien es el autor(a)").trim();
+let paginas = Number(prompt("¿Cuántas paginas tiene?"));
+const DURACION = 7;
+let primLetras = nombre.slice(0,3).toUpperCase()+"-"+ titulo.slice(0,3).toUpperCase()+"-";
+let n1 = Math.floor(Math.random()*10+1)*75;
+let paginasDia = paginas/DURACION;
+console.log(`
+    ======== PRÉSTAMO ===========;
+    Lector/a: ${nombre}
+    Título: ${titulo}
+    Autor: ${autor}
+    Número de paginas: ${paginas}
+    Código: ${primLetras+n1}
+
+    Duración: ${DURACION+" días"}
+    Páginas diarias: ${paginasDia.toFixed(0)}
+    ================================  
+    
+    `)*/
+
+/*==================================================================
+Nombre: José Gregorio López Gutiérrez
+Fecha: 04/12/26
+Módulo: MF0951- Integración de componentes software en páginas web
+Unidad: UF1305- Programación con leguajes de guión en páginas web
+-------------------------------------------------------------------
+Solicita el nombre de una persona y el número de pasos que ha realizado durante cinco días.
+calcula el total de pasos, la media diaria, el mayor y el menor número de pasos realizados
+en un día y la diferencia entre ambos. Suponiendo que cada paso equivale a 0.75 metros,
+ calcula la distancia recorrida en kilómetros */
+console.log("======Ejemplo de resultado======");
+let nombre = prompt("Ingrese su nombre ").trim();
+let dia1 = Number(prompt("Número de pasos del día 1"));
+let dia2 = Number(prompt("Número de pasos del día 2"));
+let dia3 = Number(prompt("Número de pasos del día 3"));
+let dia4 = Number(prompt("Número de pasos del día 4"));
+let dia5 = Number(prompt("Número de pasos del día 5"));
+const PASOS = 0.75;
+let totalPasos = dia1+dia2+dia3+dia4+dia5;
+let pasosKilom = (totalPasos*0.75)/1000;
+let media = totalPasos/5;
+let mayor = Math.max(dia1,dia2,dia3,dia4,dia5);
+let menor = Math.min(dia1,dia2,dia3,dia4,dia5);
+console.log(`
+    ======== ACTIVIDAD FÍSICA =========
+    Participante: ${nombre}
+    
+    Lunes: ${dia1}
+    Martes: ${dia2}
+    Miercoles: ${dia3}
+    Jueves: ${dia4}
+    Viernes: ${dia5}
+    ------------------------------------
+    Total de pasos: ${totalPasos}
+    Media diaria: ${media}
+    Máximo diario: ${mayor}
+    Mínimo diario: ${menor}
+    Diferencia: ${mayor-menor}
+    Distancia recorrida: ${pasosKilom.toFixed(2)+" Km"}
+    =========================================
+    `)
