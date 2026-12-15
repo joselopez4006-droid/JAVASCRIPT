@@ -247,7 +247,7 @@ Unidad: UF1305- Programación con leguajes de guión en páginas web
 Solicita el nombre de una persona y el número de pasos que ha realizado durante cinco días.
 calcula el total de pasos, la media diaria, el mayor y el menor número de pasos realizados
 en un día y la diferencia entre ambos. Suponiendo que cada paso equivale a 0.75 metros,
- calcula la distancia recorrida en kilómetros */
+ calcula la distancia recorrida en kilómetros 
 console.log("======Ejemplo de resultado======");
 let nombre = prompt("Ingrese su nombre ").trim();
 let dia1 = Number(prompt("Número de pasos del día 1"));
@@ -279,3 +279,151 @@ console.log(`
     Distancia recorrida: ${pasosKilom.toFixed(2)+" Km"}
     =========================================
     `)
+
+
+    //CONDICIONALES
+
+console.log("======Ejemplo de resultado======");
+let altura = Number(prompt("Ingrese su altura"));
+if (altura>=40){
+    alert("Si cumple el requisito, puede subir a la atraccion")
+}
+
+console.log("======Ejemplo de resultado-DESCUENTO======");
+let importe = Number(prompt("Ingrese el importe"));
+let descuento = 0;
+
+if (importe >= 100){
+    alert("Aplica a descuento del 10%:");
+    descuento = (importe*0.1).toFixed(2);
+}
+let precioFinal = importe-descuento;
+alert(`
+    importe original: ${importe +"€"};
+    descuento aplicado: ${descuento +"€"};
+    Precio final:${precioFinal +"€"};
+    `);
+    */
+
+/*
+console.log("======Ejemplo de resultado-NÚMERO PAR======");
+let num = Number(prompt("Introduce un número entero"));
+(num % 2===0)?alert("Es número par"):alert("Es impar");
+
+if (num % 2===0){
+    alert("Es número par");
+}
+
+console.log("======Ejemplo de resultado-ADIVINA EL NÚMERO======");
+
+let aleatorio = Math.floor(Math.random()*5)+1;
+let num = Number(prompt("adivina el número"));
+console.log("el numero secreto es: " + aleatorio);
+console.log("Tú numero elegido es: " + num);
+(aleatorio === num)?alert("Felicidades acertaste!!!"):alert("No acertaste :(");
+*/
+/*if (aleatorio === num){
+    alert("Acertaste!!!");
+}
+alert("el numero secreto es:" + aleatorio);
+
+console.log("======Ejemplo de resultado-ADIVINA EL NÚMERO======");
+
+let contraseña = prompt("Introduce la contraseña");
+let contraseña2 = prompt("Introduce nuevamente la contraseña");
+
+(contraseña === contraseña2)?alert("ACCESO CONCEDIDO"):alert("ACCESO DENEGADO!!!");
+
+console.log("======CONTROL DE AFORO======");
+
+let perso = prompt("¿Cuántas personas han ingresado?");
+let aforo = 80;
+if (perso < aforo){
+    alert("Personas en el establecimiento: " + perso);
+    alert("Aforo máximo: "+ aforo);
+    alert("Pueden entrar " (aforo-perso)+ " más");
+    
+}
+else {
+    alert("El aforo esta completo");
+}
+
+
+console.log("======CONTRASEÑA SECRETA======");
+
+const CONTRA = "123456";
+let nombre = prompt("Introduce tu nombre");
+let contraseña2 = prompt("Introduce la contraseña");
+console.log("Nombre: "+ nombre);
+if(CONTRA === contraseña2){
+    console.log("CONTRASEÑA CORREECTA");
+    console.log("¡Bienvenido(a)! " + nombre);
+}
+else{
+    console.log("ACCESO DENEGADO!!");
+}
+
+
+console.log("======DUELO DE DADO======");
+
+let nombre = prompt("Introduce tu nombre");
+let tiraJugador = Math.floor(Math.random()*6)+1;
+let tiraOrdenador = Math.floor(Math.random()*6)+1;
+console.log(`
+    La puntuación del jugador ha sido: ${tiraJugador}
+    la puntuación del ordenador ha sido: ${tiraOrdenador}
+    `);
+if(tiraJugador>tiraOrdenador){
+    alert("¡GANASTE!");
+} else{
+    alert("Perdiste");
+}
+
+console.log("======PSOITIVO, NEGATIVO O CERO======");
+let num = Number(prompt("Introduce un número"));
+console.log("nÚMERO INTRODUCIDO: "+ num);
+if (num>0){
+    alert("El número es positivo")
+}else if (num<0){
+    alert("El número es negativo")
+}else{
+    alert("El número es 0")
+}
+    
+console.log("======CLASIFICACIÓN POR EDADES======");
+let nom = prompt("INTRODUCE TU NOMBRE");
+let edad = Number(prompt("Introduce tu edad"));
+if (edad<12){
+    console.log("Menor de 12 años: Infancia");
+}else if(edad<18){
+    console.log("Desde 12 hasta 17 años: Adolescencia");
+}else if(edad<65){
+    console.log("Desde 18 hasta 64 años: Edad adulta");
+}else{
+    console.log("Mayor de 65 años: Persona mayor");
+}
+*/
+console.log("======PIEDRA PAPEL O TIJERA======");
+let elije = prompt("ELIGE PIEDRA, PAPEL O TIJERA").trim().toLowerCase();
+
+if (elije === "piedra" || elije === "papel" || elije === "tijera") {
+    let numAleatorio = Math.floor(Math.random() * 3) + 1;
+    let eleccOrdenador;
+    if (numAleatorio == 1) {
+        eleccOrdenador = "piedra";
+    } else if (numAleatorio == 2) {
+        eleccOrdenador = "papel";
+    } else {
+        eleccOrdenador = "tijera";
+    }
+    console.log("Elegiste: " + elije);
+    console.log("Eligió el ordenador: " + eleccOrdenador);
+}
+if (elije == eleccOrdenador) {
+    console.log("Ha habido un empate")
+} else if ((elije == "piedra" && eleccOrdenador == "tijera") || (elije == "papel" && eleccOrdenador == "piedra") || (elije == "tijera" && eleccOrdenador == "papel"))
+console.log("GANASTE");
+
+else {
+    console.log("NO has introducido una opción válida");
+}
